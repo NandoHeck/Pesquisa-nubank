@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesquisa de Satisfação — Nubank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+        <div class="logo">
+            <img src="img/favicon.png" alt="Logo Nubank" width="36" height="36" style="border-radius: 8px;">
+        <span>nubank</span>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Pesquisa de satisfação</h1>
+      <p>Sua opinião nos ajuda a construir um banco cada vez melhor para você.</p>
+    </div>
+
+    <form action="" method="get">
+
+      <div class="card">
+        <h2>Dados pessoais</h2>
+
+        <div class="field-group">
+          <label for="userName">Nome completo</label>
+          <input type="text" id="userName" name="userName" placeholder="Como você se chama?" required>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="userAge">Idade</label>
+            <input type="number" id="userAge" name="userAge" min="18" max="100" placeholder="Ex.: 25" required>
+          </div>
+          <div class="field-group">
+            <label for="birthDate">Data de nascimento</label>
+            <input type="date" id="birthDate" name="birthDate">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="userEmail">Email</label>
+            <input type="email" id="userEmail" name="userEmail" placeholder="seu@email.com" required>
+          </div>
+          <div class="field-group">
+            <label for="userPhone">Telefone</label>
+            <input type="tel" id="userPhone" name="userPhone" pattern="[0-9]{11}" placeholder="(85) 99999-9999">
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="userPhoto">Foto de perfil <span class="optional">opcional</span></label>
+          <input type="file" id="userPhoto" name="userPhoto" accept="image/*">
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Seu perfil</h2>
+
+        <div class="field-group">
+          <p class="field-label">Gênero</p>
+          <div class="chip-group">
+            <label class="chip">
+              <input type="radio" name="userGender" value="Feminino">
+              <span>Feminino</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="userGender" value="Masculino">
+              <span>Masculino</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="userGender" value="notInformed">
+              <span>Prefiro não informar</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="maritalStatus">Estado civil</label>
+            <select id="maritalStatus" name="maritalStatus">
+              <option value="">Selecione...</option>
+              <option>Solteiro(a)</option>
+              <option>Casado(a)</option>
+              <option>Divorciado(a)</option>
+              <option>União estável</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="userIncome">Renda mensal</label>
+            <select id="userIncome" name="userIncome">
+              <option value="">Selecione...</option>
+              <option>Até R$ 1.500</option>
+              <option>R$ 1.500 a R$ 3.000</option>
+              <option>R$ 3.000 a R$ 6.000</option>
+              <option>R$ 6.000 a R$ 10.000</option>
+              <option>Acima de R$ 10.000</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="userState">Estado</label>
+            <select id="userState" name="userState">
+              <option value="">Selecione...</option>
+              <option>Acre</option><option>Alagoas</option><option>Amapá</option>
+              <option>Amazonas</option><option>Bahia</option><option>Ceará</option>
+              <option>Distrito Federal</option><option>Espírito Santo</option>
+              <option>Goiás</option><option>Maranhão</option><option>Mato Grosso</option>
+              <option>Mato Grosso do Sul</option><option>Minas Gerais</option>
+              <option>Pará</option><option>Paraíba</option><option>Paraná</option>
+              <option>Pernambuco</option><option>Piauí</option>
+              <option>Rio de Janeiro</option><option>Rio Grande do Norte</option>
+              <option>Rio Grande do Sul</option><option>Rondônia</option>
+              <option>Roraima</option><option>Santa Catarina</option>
+              <option>São Paulo</option><option>Sergipe</option><option>Tocantins</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="userCity">Cidade</label>
+            <input type="text" id="userCity" name="userCity" placeholder="Ex.: Fortaleza">
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="clientSince">Há quanto tempo é cliente Nubank?</label>
+          <select id="clientSince" name="clientSince">
+            <option value="">Selecione...</option>
+            <option>Menos de 6 meses</option>
+            <option>6 meses a 1 ano</option>
+            <option>1 a 2 anos</option>
+            <option>2 a 4 anos</option>
+            <option>Mais de 4 anos</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Hábitos financeiros</h2>
+
+        <div class="field-group">
+          <p class="field-label">Produtos que você usa:</p>
+          <div class="chip-group">
+            <label class="chip">
+              <input type="checkbox" name="produto" value="cartao">
+              <span>Cartão de crédito</span>
+            </label>
+            <label class="chip">
+              <input type="checkbox" name="produto" value="conta">
+              <span>Conta corrente</span>
+            </label>
+            <label class="chip">
+              <input type="checkbox" name="produto" value="investimentos">
+              <span>Investimentos</span>
+            </label>
+            <label class="chip">
+              <input type="checkbox" name="produto" value="emprestimo">
+              <span>Empréstimo pessoal</span>
+            </label>
+            <label class="chip">
+              <input type="checkbox" name="produto" value="seguros">
+              <span>Seguros</span>
+            </label>
+            <label class="chip">
+              <input type="checkbox" name="produto" value="ultravioleta">
+              <span>Nubank Ultravioleta</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="gastoMensal">Gasto médio mensal no cartão</label>
+            <select id="gastoMensal" name="gastoMensal">
+              <option value="">Selecione...</option>
+              <option>Até R$ 500</option>
+              <option>R$ 500 a R$ 1.500</option>
+              <option>R$ 1.500 a R$ 3.000</option>
+              <option>R$ 3.000 a R$ 5.000</option>
+              <option>Acima de R$ 5.000</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="mainUse">Principal uso do Nubank</label>
+            <select id="mainUse" name="mainUse">
+              <option value="">Selecione...</option>
+              <option>Compras do dia a dia</option>
+              <option>Pagamento de contas</option>
+              <option>Investir dinheiro</option>
+              <option>Transferências (Pix)</option>
+              <option>Uso geral</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="favColor">Qual cor representa o Nubank pra você?</label>
+          <div class="color-row">
+            <input type="color" id="favColor" name="favColor" value="#820AD1">
+            <span class="color-hint">Além do roxo... quem sabe?</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Sua opinião</h2>
+
+        <div class="field-group">
+          <p class="field-label">Como você avalia o app do Nubank?</p>
+          <div class="chip-group">
+            <label class="chip">
+              <input type="radio" name="appRating" value="otimo">
+              <span>Ótimo</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="appRating" value="bom">
+              <span>Bom</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="appRating" value="regular">
+              <span>Regular</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="appRating" value="ruim">
+              <span>Ruim</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <p class="field-label">Como você avalia o atendimento ao cliente?</p>
+          <div class="chip-group">
+            <label class="chip">
+              <input type="radio" name="supportRating" value="otimo">
+              <span>Ótimo</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="supportRating" value="bom">
+              <span>Bom</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="supportRating" value="regular">
+              <span>Regular</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="supportRating" value="ruim">
+              <span>Ruim</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <p class="field-label">Você indicaria o Nubank para um amigo?</p>
+          <div class="nps-group">
+            <span class="nps-label">Jamais</span>
+            <div class="nps-chips">
+              <label class="chip nps-chip"><input type="radio" name="nps" value="0"><span>0</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="1"><span>1</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="2"><span>2</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="3"><span>3</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="4"><span>4</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="5"><span>5</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="6"><span>6</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="7"><span>7</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="8"><span>8</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="9"><span>9</span></label>
+              <label class="chip nps-chip"><input type="radio" name="nps" value="10"><span>10</span></label>
+            </div>
+            <span class="nps-label">Com certeza</span>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="userComment">O que poderíamos melhorar?</label>
+          <textarea id="userComment" name="userComment" placeholder="Conta pra gente o que você acha que pode ser melhor..."></textarea>
+        </div>
+      </div>
+
+      <div class="card confirmacoes">
+        <div class="check-line">
+          <input type="checkbox" id="lgpd" name="userLgpd" value="accepted" required>
+          <label for="lgpd">Concordo em participar desta pesquisa e com o uso dos meus dados conforme a LGPD</label>
+        </div>
+        <div class="check-line">
+          <input type="checkbox" id="getResult" name="userGetResult" value="accepted">
+          <label for="getResult">Quero receber o resultado da pesquisa por email</label>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="reset" class="btn-ghost">Limpar tudo</button>
+        <button type="submit" class="btn-primary">Enviar pesquisa</button>
+      </div>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Nu Pagamentos S.A. · Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
